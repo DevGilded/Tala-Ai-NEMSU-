@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "20843754294",
+    "project_id": "tala-ai-nemsu",
+    "storage_bucket": "tala-ai-nemsu.firebasestorage.app",
+    "firebase_url": "https://tala-ai-nemsu-default-rtdb.asia-southeast1.firebasedatabase.app/"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:20843754294:android:691d23a23adb366a95b997",
+        "android_client_info": {
+          "package_name": "com.opplok.tala_ai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "20843754294-1gouadnf3cle8b8814pdqpt3ae06c38g.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.opplok.tala_ai",
+            "certificate_hash": "9467750e5b578b98fd9c63f46cb352c0f6d6e77e"
+          }
+        },
+        {
+          "client_id": "20843754294-sapcbnkeav4pik6dvfu2mm3r5un4i3pu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANwfcHVpTDJA2hYP3H-esHpZNO3at77kU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "20843754294-sapcbnkeav4pik6dvfu2mm3r5un4i3pu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
